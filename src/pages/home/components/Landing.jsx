@@ -33,7 +33,7 @@ const Landing = () => {
 
     return (
         <div className=' h-screen w-full relative group '>
-            <div style={{ backgroundImage: `url(${slides[currentIndex]})` }} className='w-full h-full flex justify-center flex-col items-center text-white  rounded-b-2xl  bg-center bg-cover duration-500'>
+            <div style={{ backgroundImage: `url(${slides[currentIndex]})` }} className='bg-black w-full h-full flex justify-center flex-col items-center text-white  rounded-b-2xl  bg-center bg-cover duration-500'>
                 <span className='md:text-5xl text-4xl font-bold z-10'>Welcome to Ambica Industries</span>
                 <span className='text-2xl mt-3 font-semibold z-10'>Your trusted partner in the Bearing industry</span>
             </div>
