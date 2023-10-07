@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&family=Marck+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gabarito", "Calibri";
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.font-poppins {
+  font-family: "Poppins", "Calibri";
+}
+
+.small-heading {
+  border-bottom: 2px solid red;
+  color: grey;
+  font-size: 1rem;
+  width: fit-content;
+}
+
+.normal-heading {
+  color: rgb(34, 34, 34);
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 3.2rem;
+}
+
+.button-link {
+  border: 1px solid #c70039;
+  color: #c70039;
+  border-radius: 1rem;
+  width: fit-content;
+  padding-inline: 1rem;
+  padding-block: 0.2rem;
+}
+
+.button-link:hover {
+  background-color: #c70039;
+  color: white;
+}

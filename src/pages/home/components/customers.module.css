@@ -1,0 +1,9 @@
+.customerSection::before {
+  background: url("./src/assets/img4.webp") no-repeat fixed center center/cover;
+  content: "";
+  position: absolute;
+  height: 35em;
+  width: 100%;
+  z-index: -1;
+  filter: brightness(50%);
+}
