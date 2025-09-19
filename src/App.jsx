@@ -1,24 +1,24 @@
 import React from "react";
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Navbar from './components/Navbar';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
 
 // Import main pages
-import Home from './pages/Home';
-import About from './pages/About';
-import Services from './pages/Services';
-import Machinery from './pages/Machinery';
-import Industries from './pages/Industries';
-import Quality from './pages/Quality';
-import Clients from './pages/Clients';
-import Contact from './pages/Contact';
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Services from "./pages/Services";
+import Machinery from "./pages/Machinery";
+import Industries from "./pages/Industries";
+import Quality from "./pages/Quality";
+import Clients from "./pages/Clients";
+import Contact from "./pages/Contact";
 
 // Import service sub-pages
-import CNCMachining from './pages/services/CNCMachining';
-import BearingRings from './pages/services/BearingRings';
-import BrakeDrums from './pages/services/BrakeDrums';
-import TextileGears from './pages/services/TextileGears';
-import JobWork from './pages/services/JobWork';
-import Fabrication from './pages/services/Fabrication';
+import CNCMachining from "./pages/services/CNCMachining";
+import BearingRings from "./pages/services/BearingRings";
+import BrakeDrums from "./pages/services/BrakeDrums";
+import TextileGears from "./pages/services/TextileGears";
+import JobWork from "./pages/services/JobWork";
+import Fabrication from "./pages/services/Fabrication";
 
 const App = () => {
   return (
@@ -35,7 +35,7 @@ const App = () => {
           <Route path="/quality" element={<Quality />} />
           <Route path="/clients" element={<Clients />} />
           <Route path="/contact" element={<Contact />} />
-          
+
           {/* Service Sub-Routes */}
           <Route path="/services/cnc-machining" element={<CNCMachining />} />
           <Route path="/services/bearing-rings" element={<BearingRings />} />

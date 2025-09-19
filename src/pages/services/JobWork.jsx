@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const JobWork = () => {
   return (
@@ -9,14 +9,16 @@ const JobWork = () => {
             Custom Job Work Services
           </h1>
           <p className="text-body text-lg max-w-3xl mx-auto">
-            Threading, grooving, boring and custom machining operations for diverse industrial needs
+            Threading, grooving, boring and custom machining operations for
+            diverse industrial needs
           </p>
         </div>
-        
+
         <div className="bg-white border border-ambica-light rounded-lg shadow-lg p-8 text-center">
           <h2 className="text-heading text-2xl font-bold mb-4">Coming Soon</h2>
           <p className="text-body mb-6">
-            Detailed information about our custom job work services will be available soon.
+            Detailed information about our custom job work services will be
+            available soon.
           </p>
           <button className="bg-ambica-primary hover:bg-opacity-90 text-white px-6 py-3 rounded-lg font-semibold transition-all">
             Contact for Details
